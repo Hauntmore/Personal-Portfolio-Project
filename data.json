@@ -1,0 +1,66 @@
+{
+    "name": "Kevin Le",
+    "telephone": "+1 (503) 997-4405",
+    "email": "kevinle@uoregon.edu",
+    "description": "My name is Kevin Le, and I am an undergraduate Computer Science student in progress of obtaining a Bachelor of Science degree at the University of Oregon. I have a passion for entrepreneurship, technology, engineering, and cybersecurity. In my free time, I enjoy hanging out with friends, working on my passion projects, and working on myself in all aspects of my life. I am always eager to learn new skills and take on new challenges. Please feel free to contact me on any of my available platforms.",
+    "skills": [
+        [
+            "HTML",
+            2
+        ],
+        [
+            "CSS",
+            2
+        ],
+        [
+            "React",
+            0.25
+        ],
+        [
+            "Django",
+            0.25
+        ],
+        [
+            "JavaScript",
+            3
+        ],
+        [
+            "Node.js",
+            3
+        ],
+        [
+            "TypeScript",
+            1.5
+        ],
+        [
+            "Python",
+            0.5
+        ],
+        [
+            "Git & GitHub",
+            1.25
+        ]
+    ],
+    "projects": [
+        {
+            "name": "Personal Portfolio Website",
+            "description": "A website to showcase some things about me, my skills, projects, and contact information as well. It's built using HTML, CSS, and JavaScript.",
+            "link": null
+        },
+        {
+            "name": "Tic Tac Toe Game",
+            "description": "A Python script that allows two players to play the game in the terminal. It checks for win conditions and handles invalid inputs.",
+            "link": null
+        },
+        {
+            "name": "To-Do List Application",
+            "description": "An application that allows users to create, read, update, and delete tasks. It uses a simple user interface and stores tasks in a local file.",
+            "link": null
+        }
+    ],
+    "recommendations": [
+        "He is a loyal and hardworking individual who is always willing to go the extra mile to ensure that tasks are completed to the best of his ability.",
+        "A loose cannon in the best way possible. Kevin is a creative thinker and problem solver who is not afraid to take risks and try new things.",
+        "A pleasure to work with. Kevin is a team player who is always willing to lend a helping hand and support his colleagues."
+    ]
+}
